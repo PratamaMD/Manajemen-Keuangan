@@ -1,0 +1,6 @@
+{
+  "name": "Keuangan Glass",
+  "description": "Aplikasi manajemen keuangan pribadi premium dengan desain Liquid Glass yang elegan dan modern bergaya iOS 26.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
